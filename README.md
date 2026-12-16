@@ -2,9 +2,9 @@
 
 Proyecto del curso de IA en desarrollo
 
-## Resumen
+##Resumen
 
-Sistema basado en Visión por Computadora y NLP para digitalizar, transcribir y estructurar automáticamente libros matrices y actas manuscritas antiguas, convirtiendo archivos físicos frágiles en bases de datos buscables.
+Sistema basado en Visión por Computadora y NLP para digitalizar, transcribir y estructurar automáticamente libros matrices y actas manuscritas antiguas, convirtiendo archivos físicos frágiles en bases de datos digitales buscables y seguras.
 
 ## Antecedentes
 
