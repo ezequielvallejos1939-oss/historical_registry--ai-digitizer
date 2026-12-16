@@ -1,10 +1,10 @@
-# Digitalizador Inteligente de Libros Históricos
-
-Proyecto del curso de IA en desarrollo
-
 ##Resumen
 
 Sistema basado en Visión por Computadora y NLP para digitalizar, transcribir y estructurar automáticamente libros matrices y actas manuscritas antiguas, convirtiendo archivos físicos frágiles en bases de datos digitales buscables y seguras.
+
+Proyecto del curso de IA en desarrollo
+
+# Digitalizador Inteligente de Libros Históricos
 
 ## Antecedentes
 
